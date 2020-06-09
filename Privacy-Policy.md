@@ -1,4 +1,4 @@
-**# # Terms and Privacy Policy** - 6/9/2020
+# Terms and Privacy Policy
 
 ## **PRIVACY**
 The software does not collect, use, or share any personal information of you or of your stored data.
@@ -19,3 +19,4 @@ The software is owned by KSToybox. You are not allowed to modify, translate, rev
 If you have any questions, please contact the author: [kstoyboxapp@gmail.com](kstoyboxapp@gmail.com)
 
  
+Last updated: 09.06.2020 by KSToyBox
